@@ -120,5 +120,3 @@ This starts the frontend on http://localhost:5173.
 ## 📄 License
 This project is licensed under MIT. Feel free to use and modify.
 
-## ✨ Credits
-Made with  by Anak Vyas
